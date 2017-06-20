@@ -14,11 +14,11 @@ parts: GameMaster, ColliderHandler and MethodCallerHandler
 Game Manager and touch detection / GameMaster.cs + ColliderHandler.cs
 - Every scene has a single GameManager gameobject in them. GameManager needs to be tagged as "GameManager".  
 - GameMaster gameobject has to have GameMaster Script attached to it as a component.  
- - GameMaster script holds all the methods from touch gameobjects.  
+  - GameMaster script holds all the methods from touch gameobjects.  
 - GameMaster gameobject has to have ColliderHandler Script attached to it as a component.  
- - ColliderHandler handles the touch input.  
- - ColliderHandler tells MethodHandlerCaller to call a method from GameMaster script.  
---- MethodCallerHandler is a component of the gameobject that is being touched.    
+  - ColliderHandler handles the touch input.  
+  - ColliderHandler tells MethodHandlerCaller to call a method from GameMaster script.  
+    - MethodCallerHandler is a component of the gameobject that is being touched.    
 
 
 Interactable gameobjects / MethodCallerHandler.cs  

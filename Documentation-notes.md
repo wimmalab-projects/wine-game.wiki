@@ -24,4 +24,10 @@ Game Manager and touch detection / GameMaster.cs + ColliderHandler.cs
 Interactable gameobjects / MethodCallerHandler.cs  
 - Any gameobject in the scene that requires touch input. (shop, customers, scene transition buttons and so on)
 - these gameobjects have MethodCallerHandler.cs attached to them as component
-- you need to set Methodname string in editor to match a method name inside GameMaster script for it to work.
+- you need to set Methodname string in editor to match a method name inside GameMaster script for it to work.  
+
+Camera Rails system  
+  
+- Camera Rails system contains two empty gameobjects that define two distinct positions the camera can move into.  
+- Position gameobjects in this case have same position except x axis.  
+- Camera slowly moves between these two positions using mathf.lerp in its X-axis  

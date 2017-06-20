@@ -31,3 +31,31 @@ Camera Rails system
 - Camera Rails system contains two empty gameobjects that define two distinct positions the camera can move into.  
 - Position gameobjects in this case have same position except x axis.  
 - Camera slowly moves between these two positions using mathf.lerp in its X-axis  
+
+Shop
+
+- Shop is a canvas gameobject  
+  - this gameobject has horizontal layout group component in it with Height tagged in both, Control Child size and Child force expand  
+- Shop gameobject has two child gameobjects called Scroll View and Info  
+  - Scroll View has it's automatically generated children minus the horizontal scrollbar which i removed.  
+    - Content under viewport has GridLayoutGroup component attached to it (this is where all the shop items are placed)  
+  - Info gameobject has four child gameobjects  
+    - all of these objects have layout element component attached to them.  
+    - SelectedItemDesc is a text ui object that holds the item description  
+    - SelectedItemImage is image ui object that holds the item image  
+    - SelectedItemName is a ui text object that holds the item name  
+    - Buy is also a ui image object that has the BuyButton script attached to it as component  
+  
+Shop.cs  
+- Shop.cs is attached to GameManager  
+- You need to drag shopcanvas item to GameManager shop component  
+- You need to drag shopItemPrefab item to GameManager shop component  
+  
+ShopItemPrefab  
+- ShopItemPrefab is a canvas ui object  
+- ShopItemPrefab holds shopslot script as a component  
+
+ShopSlot.cs  
+- shopslot.cs is touchmanager for shop items  
+- it registers the touch in specifig shopitemprefab and tells shop which item is selected  
+

@@ -8,8 +8,8 @@ Transition
 
 Transition uses a single black sprite scaled to cover the camera and then some for padding. CurtainControls script gets the sprite renderer of the sprite and sets it alpha gradually to 1 covering the screen. Once the view is hidden with the "Curtain" currently active camera gets set to inactive and immidiately after the camera from the scene we want is set to active. Lastly, the curtain sprite renderer color alpha is returned to 0, revealing the view once again.
 
-Touch System
-parts: GameMaster, ColliderHandler and MethodCallerHandler
+Touch System  
+parts: GameMaster, ColliderHandler and MethodCallerHandler  
 
 Game Manager and touch detection / GameMaster.cs + ColliderHandler.cs
 - Every scene has a single GameManager gameobject in them. GameManager needs to be tagged as "GameManager".
@@ -18,10 +18,10 @@ Game Manager and touch detection / GameMaster.cs + ColliderHandler.cs
 - GameMaster gameobject has to have ColliderHandler Script attached to it as a component.
 -- ColliderHandler handles the touch input.
 -- ColliderHandler tells MethodHandlerCaller to call a method from GameMaster script.
---- MethodCallerHandler is a component of the gameobject that is being touched.
+--- MethodCallerHandler is a component of the gameobject that is being touched.  
 
 
-Interactable gameobjects / MethodCallerHandler.cs
+Interactable gameobjects / MethodCallerHandler.cs  
 - Any gameobject in the scene that requires touch input. (shop, customers, scene transition buttons and so on)
 - these gameobjects have MethodCallerHandler.cs attached to them as component
 - you need to set Methodname string in editor to match a method name inside GameMaster script for it to work.

@@ -59,4 +59,4 @@ ShopSlot.cs
 - shopslot.cs is touchmanager for shop items  
 - it registers the touch in specifig shopitemprefab and tells shop which item is selected  
 
-Wine Class ((Example Excel sheet)[])
+Wine Class ([Example Excel sheet]())

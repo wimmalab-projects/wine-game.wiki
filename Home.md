@@ -7,8 +7,5 @@
 |   |   |
 |---|---|
 |![](<img src="https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/maingameview.PNG" width="48">)|testi|
-
-
-
-![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/crushgrapes1.PNG)
-![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/crushgrapes2.PNG)
+|![](<img src="https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/crushgrapes1.PNG" width="48">)||
+|![](<img src="https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/crushgrapes2.PNG" width="48">)||

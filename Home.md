@@ -1,1 +1,3 @@
-Welcome to the wine-game wiki!
+#Wine-game
+
+![][https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/maingameview.PNG]

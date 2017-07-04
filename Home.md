@@ -1,5 +1,8 @@
-# Wine-game  
+# What we do
 
+We are making an educational game for Hospitality Management students. In our game, player plants the vine, cultivates it and then makes the wine from grapes. The player must know who to sell the wine to. The right client who wants a specific wine will compare the players wine against the one he wants and gives feedback accordingly
+
+# Who we are
 ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/skillscard_mikko_tiitinen.jpg)
 ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/skillscard_carita_tammelin.jpg)
 ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/skillscard_rami_ojala.jpg)

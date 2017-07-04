@@ -6,7 +6,7 @@
 
 |   |   |
 |---|---|
-|![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/maingameview.PNG = 100)|testi|
+|![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/maingameview.PNG = 100x50)|testi|
 
 
 

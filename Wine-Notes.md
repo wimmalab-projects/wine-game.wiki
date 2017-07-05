@@ -7,3 +7,5 @@ This is our custom lexigon based on WSET Level 2 Wine-Lexicon. It is highly mini
 ## Wines made with our lexicon
 
 [![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wines.PNG)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wines.PNG)
+
+## How it works

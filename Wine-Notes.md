@@ -1,6 +1,6 @@
 # Wine Lexicon
 
-This is our custom lexicon based on WSET Level 2 Wine-Lexicon. It is highly minimized and compacted to suit easy wine creation for Soul of Wine.
+This is our custom lexicon based on WSET Level 2 Wine-Lexicon. It is highly minimized and compacted to suit easy wine creation for our Wine game
 
 [![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)
 

@@ -1,1 +1,1 @@
-Welcome to the wine-game wiki!
+Welcome to the Soul of Wine wiki!

@@ -1,6 +1,6 @@
 # Wine Lexicon
 
-This is our custom lexigon based on WSET Level 2 Wine-Lexicon. It is highly minimized and compacted to suit easy wine creation for Soul of Wine.
+This is our custom lexicon based on WSET Level 2 Wine-Lexicon. It is highly minimized and compacted to suit easy wine creation for Soul of Wine.
 
 [![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)
 
@@ -9,4 +9,4 @@ This is our custom lexigon based on WSET Level 2 Wine-Lexicon. It is highly mini
 [![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wines.PNG)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wines.PNG)
 
 ## How it works  
-The idea is to compare the matrixes of two wines and see how many matches we get. From that number it is easy to calculate an arithmetic median or make a system of our own.
+The idea is to compare the matrices of two wines and see how many matches we get. From that number it is easy to calculate an arithmetic median or make a system of our own.

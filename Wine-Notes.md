@@ -1,3 +1,9 @@
-This is our custom lexigon based on WSET Level 2 Wine-Lexicon.
+# Wine Lexicon
+
+This is our custom lexigon based on WSET Level 2 Wine-Lexicon. It is highly minimized and compacted to suit easy wine definition.
 
 [![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)
+
+## Wines made with out lexicon
+
+[![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wines.PNG)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wines.PNG)

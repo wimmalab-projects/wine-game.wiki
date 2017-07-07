@@ -6,6 +6,7 @@ This is our custom lexicon based on WSET Level 2 Wine-Lexicon. It is highly mini
   
 - Lexicon has now been simplified so that all the Aromas and flavors are under same gategory.
 ## Wines made with our lexicon
+    [![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/new%20list%20of%20aromas.png)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/new%20list%20of%20aromas.png)
 
 [![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wines.PNG)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wines.PNG)
 

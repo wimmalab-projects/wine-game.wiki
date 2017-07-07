@@ -1,8 +1,8 @@
 # Wine Lexicon
 
-This is our custom lexicon based on WSET Level 2 Wine-Lexicon. It is highly minimized and compacted to suit easy wine creation for our Wine game
+This is our custom lexicon based on WSET Level 2 Wine-Lexicon. It is highly minimized and compacted to suit easy wine creation for our Wine game (outdated)
 
-[![Outdated](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)
+[![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/custom_lexicon_based_on_wset_level_2_lexicon.PNG)
   
 - Lexicon has now been simplified so that all the Aromas and flavors are under same gategory.
 ## Wines made with our lexicon

@@ -1,3 +1,5 @@
+[test](#foo)
+
 Scene Switching
 
 Documentation
@@ -60,3 +62,5 @@ ShopSlot.cs
 - it registers the touch in specifig shopitemprefab and tells shop which item is selected  
 
 Wine Class ([Example Excel sheet](https://github.com/wimmalab-projects/wine-game/raw/master/WikiAssets/example_wine_made_with_wine_class.xlsx))
+
+# Foo

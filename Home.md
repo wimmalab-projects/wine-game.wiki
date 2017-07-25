@@ -14,8 +14,10 @@ We are making an educational game for Hospitality Management students. In our ga
 
 # For Wimma lab in 2018!
 
-- Trello cards for Wimma Lab 2018 can be found [Here!](https://github.com/wimmalab-projects/wine-game/raw/master/WikiAssets/PengWin%20Game%20Trello%20cards.xlsx)
-- Production Handbook [Here!](https://github.com/wimmalab-projects/wine-game/raw/master/WikiAssets/Tuotantok%C3%A4sikirja.docx)
+- Original idea and customer story [Here!](https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/asiakastarina%20viini-peli.txt)  
+- Trello cards for Wimma Lab 2018 can be found [Here!](https://github.com/wimmalab-projects/wine-game/raw/master/WikiAssets/PengWin%20Game%20Trello%20cards.xlsx)  
+- Production Handbook [Here!](https://github.com/wimmalab-projects/wine-game/raw/master/WikiAssets/Tuotantok%C3%A4sikirja.docx)  
+- [dawut](https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/muistiinpanoja.txt)  
 
 # Who we are
 ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/skillscard_mikko_tiitinen.jpg)

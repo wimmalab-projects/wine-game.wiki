@@ -159,13 +159,13 @@ Parts: [Client.cs](https://github.com/wimmalab-projects/wine-game/blob/master/As
 ### Customer panel
 - CustomerPanel prefab is a UI panel type and it holds:
     - Image component for the background
-      - Another UI panel that is hidden with alpha. This could also be a empty gameobject.
-        - CustomerImage that is a UI Image. This will show the client that we are currently interacting with.
-        - RestaurantButton that is a UI Button. This is used as a sell button when client is a restaurant client.
-          - UI Buttons automatically included text gameobject that holds the button name.
-        - UI Button for FarmButton that accepts farm clients. (Not fully implemented)
+      - Another UI panel, that is hidden with alpha. This could also be an empty gameobject.
+        - CustomerImage, that is a UI Image. This will show the client that we are currently interacting with.
+        - RestaurantButton, that is a UI Button. This is used as a sell button when client is a restaurant client.
+          - UI Buttons automatically included text gameobject that holds the button name in a text component.
+        - UI Button for FarmButton, that accepts farm clients. (Not fully implemented)
       - Scrollview as info panel. This shows the explanation for the wine our client wants.
-      - Another scrollview to list all available wines that can be sold. This is hidden unless sold is pressed once.
+      - Another scrollview to list all available wines, that can be sold. This is hidden unless "sell" is pressed once.
       - UI Button for exit in the top right corner  
 
 

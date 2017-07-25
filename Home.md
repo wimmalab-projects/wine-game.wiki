@@ -12,7 +12,9 @@ We are making an educational game for Hospitality Management students. In our ga
 
 # [Development documentation](https://github.com/wimmalab-projects/wine-game/wiki/Documentation)
 
-# [Soul of Wine in 2018!]()
+# Soul of Wine in 2018!
+
+- Trello cards for Wimma Lab 2018 can be found [Here!](https://github.com/wimmalab-projects/wine-game/raw/master/WikiAssets/PengWin%20Game%20Trello%20cards.xlsx)
 
 # Who we are
 ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/skillscard_mikko_tiitinen.jpg)

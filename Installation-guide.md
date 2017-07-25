@@ -17,4 +17,4 @@ This guide is for installing Soul of Wine: The game. The guide is needed, becaus
 
 <img src="https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/Screenshot_20170725-145558.png" width="450" height="200">
 
-<img src="https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/Screenshot_20170725-145608.png" width="400" height="600">
+<img src="https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/Screenshot_20170725-151518.png" width="400" height="600">

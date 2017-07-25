@@ -11,7 +11,8 @@ This guide is for installing Soul of Wine: The game. The guide is needed, becaus
 ## Step 2
 ### Download the APK
 - [Download the APK](https://github.com/wimmalab-projects/wine-game/raw/master/Build/Build2/SoulOfWine.apk) using your mobile device.
-- Next, go to your app drawer and find Downloads. Open the APK you downloaded and install it.
+- Go to your app drawer and find Downloads.
+- Open the APK you downloaded and install it.
 
 <img src="https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/Screenshot_20170725-143149.png" width="450" height="200">
 

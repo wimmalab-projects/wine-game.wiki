@@ -10,15 +10,20 @@
   - [Shop.cs](#shopcs)
   - [ShopItemPrefab](#shopitemprefab)
   - [ShopSlot.cs](#shopslotcs)
+- [Item Class](#item-class)
 - [Wine Class](#wine-class)
   - [Comparison Matrix](#comparison-matrix)
   - [Wine attribute links](#wine-attribute-links)
 - [Database](#database)
   - [Database.cs](#databasecs)
   - [Json](#json)
+- [Inventory](#inventory)
 - [Customer system](#customer-system)
   - [Customer panel](#customer-panel)
+  - [GetFinishedWines](#getfinishedwines)
 - [Animations](#animations)
+- [Audio](#audio)
+- [Feedback System](#feedback-system)
 
 # About
 Unity version: Windows 10 x64, 5.6.1f1 (2860b30f0b54) Personal  
@@ -78,7 +83,7 @@ Parts: [Shop.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Asse
     - Info gameobject has four child gameobjects  
     - all of these objects have layout element component attached to them.  
     - SelectedItemDesc is a text UI object, that holds the text component with the item description  
-    - SelectedItemImage is image UI object, that holds the image componen with the item image  
+    - SelectedItemImage is image UI object, that holds the image component with the item image  
     - SelectedItemName is a UI text object, that holds the text component with the item name  
     - Buy is also a UI image object, that has the BuyButton script attached to it as component  
 
@@ -94,6 +99,13 @@ Parts: [Shop.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Asse
 ### ShopSlot.cs  
 - ShopSlot.cs is a touchmanager for shop items  
 - It registers the touch in a specific shopitemprefab and tells the shop which item is selected  
+
+# Item Class
+Parts: [Item.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/Item.cs)
+
+- Item class holds all the information that every single item has, like name, description, id and value.
+- Item class is a parent of most Items in the game.
+- Item class also holds the methods for adding and removing items from the stack.
 
 # Wine Class
 Parts: [GameMaster](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/GameMaster.cs), [Wine.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/Wine.cs), [ItemOurWine.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/ItemOurWine.cs), [OurWine.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/OurWine.cs), [WinePrefab.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/WinePrefab.cs)
@@ -147,8 +159,15 @@ Parts: [Database.cs](https://github.com/wimmalab-projects/wine-game/blob/master/
 
   ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/databasejson.PNG)
 
+# Inventory
+Parts: [Inventory.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/Inventory.cs)
+
+- Inventory is a part of gamemaster gameobject. It holds the items from our database.
+- Inventory must be a part of gamemaster becaues it is accessed with getcomponent in gamemaster.
+
 # Customer System
-Parts: [Client.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/Client.cs), [CustomerPanel.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/CustomerPanel.cs)
+Parts: [Client.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/Client.cs), [CustomerPanel.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/CustomerPanel.cs),
+[GetFinishedWines.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/GetFinishedWines.cs)
 - Client can be either farmer or restaurant keeper. Farmer is not currently fully implemented.
 - Client class has a budget implemented for the farmer system.
 - Explanation is meant for a string, that is parsed from the wine that the customer wants (not implemented)
@@ -173,9 +192,24 @@ Parts: [Client.cs](https://github.com/wimmalab-projects/wine-game/blob/master/As
 
   ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/customerpanel2.png)
 
+### GetFinishedWines  
+- This loads all the wines from inventory that are bottled and displays them in a list for sale.
+
 # Animations  
 - All graphics are created by Carita.
 - We simply selected the sprites that we wanted to use and drag'n'drop'd them on to the scene for idle standing animations in town view.
 - We needed to create different animations for canvas, because these didn't work by drag and drop.
 - We created an empty canvas object, with an animator component inside it and created a new animation for each animation and recorded them one by one.
   - These animations are used in the feedback panel together with the feedback text, that the player got from their wine.
+
+# Audio
+Parts: [DestroySFX.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/DestroySFX.cs)
+
+- DestroySFX is a simple script used in unison of sound effects. Its only job is to destroy the instantiated sound effect after it expires.
+- Could be modified to get the audiosource clip length to automatically get the life time of the gameobject.
+
+# Feedback system
+Parts: [FeedbackPanel.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/FeedbackPanel.cs)
+
+- Feedback panel is made of the parent object, that is a UI Image, ClientSprite that is a UI Image, reviewText, that is a UI Text and a UI Button for "Okay!".
+- Feedback system gives the player a visual feedback from selling the wine in the form of text and an animated picture.

@@ -37,7 +37,7 @@ Parts: [GameMaster](https://github.com/wimmalab-projects/wine-game/blob/master/A
 Parts: [GameMaster](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/GameMaster.cs), [MainAltCamControls](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/MainAltCamControls.cs)
 - Each render layer has it's own camera. These cameras can have two distinct positions inside the scene (campos1 and campos2 inside the prefab)  
 
-  ![](camPrefab.png)
+  ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/camPrefab.PNG)
 
 - This rail system was implemented to give more space for the views. Changing these positions is done by calling a Transition method inside the MainAltCamControls script, where the game will lerp2d the transform position from a to b (this should probably be changed later on, as lerp feels pretty resource heavy on phones and isn't quite as smooth as we hoped)
 
@@ -100,7 +100,7 @@ Parts: [GameMaster](https://github.com/wimmalab-projects/wine-game/blob/master/A
 - Current iteration of Wine class has all the Aromas and Flavor gategories combined under a single enum. Single enum is used, because the database is json and writing json with nested enums would take too long.
 - Aromas and flavors are also a single list instead of seperate lists for each, because tastes and scents go almost hand in hand.
 
-  ![](wines.PNG)
+  ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wines.PNG)
 
 ### Comparison matrix
 - To compare our wines, we created a comparison matrix.
@@ -127,7 +127,7 @@ Parts: [GameMaster](https://github.com/wimmalab-projects/wine-game/blob/master/A
 - Body
     - Normally body is affected by many things, but in code it is stitched, from adding alcohol level and tannin level together.
 
-    ![](wineattributeBody.PNG)
+    ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/wineattributeBody.PNG)
 - Finish
     - Removed, because it requires tasting the wine.
 
@@ -137,7 +137,7 @@ Parts: [Database.cs](https://github.com/wimmalab-projects/wine-game/blob/master/
 - There were some issues loading in the json as an array, so we had to create a wrapper for the itemcollection.
 - itemcollection holds all the item types as lists, which can be combined later in to one Item array.
 
-  ![](databasecs.png)
+  ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/databasecs.PNG)
 
 ### Json
 - We used unity's own json utility to read in the database.json file to list our items and grapewines.
@@ -145,7 +145,7 @@ Parts: [Database.cs](https://github.com/wimmalab-projects/wine-game/blob/master/
 - The data was meticulously harvested with Google and Wikipedia.
 - Each database entry for VineGrape class is done twice, one for the vine and one for the grape.
 
-  ![](databasejson.png)
+  ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/databasejson.PNG)
 
 # Customer System
 Parts: [Client.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/Client.cs), [CustomerPanel.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/CustomerPanel.cs)
@@ -169,9 +169,9 @@ Parts: [Client.cs](https://github.com/wimmalab-projects/wine-game/blob/master/As
       - UI Button for exit in the top right corner  
 
 
-  ![](customerpanel.png)  
+  ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/customerpanel.png)  
 
-  ![](customerpanel2.png)
+  ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/customerpanel2.png)
 
 # Animations  
 - All graphics are created by Carita.

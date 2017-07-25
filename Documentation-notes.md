@@ -25,12 +25,12 @@ Unity version: Windows 10 x64, 5.6.1f1 (2860b30f0b54) Personal
 Soul of Wine Version: [2ae99f5598f722cb5aed10a22b5dc19829d5a4c2](https://github.com/wimmalab-projects/wine-game/commit/2ae99f5598f722cb5aed10a22b5dc19829d5a4c2)  
 
 # GameMaster
-- Gamemasters original design idea was to host every bit of code that is not necessary to appear more than once (methods inside scripts that were present in multiple gameobjects were placed in gamemaster among other things) this kinda got lost during the development and now some are there and some aren't.
+- Gamemasters original design idea, was to host every bit of code, that is not necessary to appear more than once (methods inside scripts that were present in multiple gameobjects were placed in gamemaster among other things). This kinda got lost during the development and now some are there and some aren't.
 
 # Scene transitioning
 Parts: [GameMaster](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/GameMaster.cs), fadetoblacktile, [CurtainControls](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/CurtainControls.cs)
 - There is only one Scene in the whole game (maybe later there will be an additional scene for main menu).   
--  Loading different "levels" is done currently with smoke and mirrors. "Level" is its own render layer inside unity and "changing level" calls a method FadeToBlack(); (inside CurtainControls script) that pulls a curtain over the main view (called "fadetoblacktile" and it must be tagged as "Curtain"), changes the camera and then fades the curtain out, giving a kind of "transitioning" effect.  
+-  Loading different "levels" is done currently with smoke and mirrors. "Level" is its own render layer inside unity and "changing level" calls a method FadeToBlack(); (inside CurtainControls script), that pulls a curtain over the main view (called "fadetoblacktile" and it must be tagged as "Curtain"), changes the camera and then fades the curtain out, giving a kind of "transitioning" effect.  
 - Each camera has its own culling masks set, so that they only see what they need to see, while the other "levels" still function hidden in plain sight.
 
 ## Camera rails

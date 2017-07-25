@@ -3,10 +3,18 @@ This guide is for installing Soul of Wine: The game. The guide is needed, becaus
 
 ## Step 1
 ### Enable installing from unknown sources
-Go to Settings, scroll down to Security, and select Unknown sources. Selecting this option will allow you to install apps outside of the Google Play store.
+- Go to Settings, scroll down to Security, and select Unknown sources.
+- Selecting this option will allow you to install apps outside of the Google Play store.
 
-![Enable installing from unknown sources](http://imgur.com/a/Pu53f)
+<img src="https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/Screenshot_20170725-143200.png" width="500" height="400">
 
 ## Step 2
 ### Download the APK
-[Download the APK](https://github.com/wimmalab-projects/wine-game/raw/master/Build/Build2/SoulOfWine.apk) using your mobile device or computer. Next, go to your app drawer and find Downloads. Open the APK you downloaded and install it.
+- [Download the APK](https://github.com/wimmalab-projects/wine-game/raw/master/Build/Build2/SoulOfWine.apk) using your mobile device.
+- Next, go to your app drawer and find Downloads. Open the APK you downloaded and install it.
+
+<img src="https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/Screenshot_20170725-143149.png" width="400" height="200">
+
+<img src="https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/Screenshot_20170725-145558.png" width="450" height="200">
+
+<img src="https://github.com/wimmalab-projects/wine-game/blob/master/WikiAssets/Screenshot_20170725-145608.png" width="400" height="600">

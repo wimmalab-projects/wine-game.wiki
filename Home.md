@@ -12,6 +12,8 @@ We are making an educational game for Hospitality Management students. In our ga
 
 # [Development documentation](https://github.com/wimmalab-projects/wine-game/wiki/Documentation)
 
+# [Soul of Wine in 2018!]()
+
 # Who we are
 ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/skillscard_mikko_tiitinen.jpg)
 ![](https://raw.githubusercontent.com/wimmalab-projects/wine-game/master/WikiAssets/skillscard_carita_tammelin.jpg)

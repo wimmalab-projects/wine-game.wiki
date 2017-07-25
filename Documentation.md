@@ -24,6 +24,12 @@
 - [Animations](#animations)
 - [Audio](#audio)
 - [Feedback System](#feedback-system)
+- [Timer scripts](#timerscripts)
+- [Crush view](#crushview)
+- [Tutorial](#tutorial)
+- [Player class](#playerclass)
+- [Save and load](#saveandload)
+- [Options and profile](#optionsandprofile)
 
 # About
 Unity version: Windows 10 x64, 5.6.1f1 (2860b30f0b54) Personal  
@@ -213,3 +219,113 @@ Parts: [FeedbackPanel.cs](https://github.com/wimmalab-projects/wine-game/blob/ma
 
 - Feedback panel is made of the parent object, that is a UI Image, ClientSprite that is a UI Image, reviewText, that is a UI Text and a UI Button for "Okay!".
 - Feedback system gives the player a visual feedback from selling the wine in the form of text and an animated picture.
+
+# Timer scripts
+Parts: [PlantGround.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/PlantGround.cs) [FermentorScript.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/FermentorScript.cs) [ClarificationScript.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/ClarificationScript.cs) [BottlingScript.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/BottlingScript.cs)  
+
+- Timer scripts are used to run a timer for different processes in the game.
+- These processes are planting, fermenting, clarificating and bottling.
+- Every script holds the custom wine gameobject except the PlantGround.cs.
+
+### Plantground.cs
+- Is attached to the wineplant gameobjects in the farm view.
+- Holds a list of sprites for different states of growing.
+- Sprites change after the timer reaches a certain point.
+
+### FermentorScript.cs
+- Is attached to the fermentor gameobjects in the brewery view.
+- Sets the wine type of the custom wine gameobject depending on the timer value.
+
+### ClarificationScript.cs
+- Is attached to the barrel gameobjects in the brewery view.
+- Changes the custom wine gameobjects "Clarity" and "Condition" states.
+
+### BottlingScript.cs
+- Is attached to the bottling machine gameobject in the brewery view.
+- Changes the custom wine gameobjects "Is Bottled" state.
+
+# Crush view
+Parts: [CrushScript.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/CrushScriptFix.cs) [GrapeScript.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/grapeScript.cs) 
+
+- Crush view is a gameobject which is used for the grape crush minigame.
+- The object of the minigame is to crush a certain amount of grapes by tapping them.
+    - You win if you succesfully crush 34 grapes.
+        - After winning the game you are asked to name your wine.
+    - You lose if 10 grapes go pass the screen.
+- It includes camera, background, canvas, floor collider and spawnpoints for the grapes.
+    - Canvas includes:
+        - Fillable image which fills when a player crushes a grape.
+        - Gameover text to inform player that he/she lost.
+        - Missed text to inform player how many grapes has gone pass the screen.
+        - Gamestart text that shows the instructions for the game.
+        - Ready button to start the game.
+        - Winename input field to name your wine.
+    - Floor collider is used to destroy the grapes that have gone pass the screen.
+    - There are 4 spawnpoints at the top of the screen. The grapes spawn in these randomly and start falling down.
+    
+### CrushScript.cs
+- CrushScript.cs is script attached to Crush view.
+- It is used to run the grape crush minigame.
+- Drag all the UI elements from the Crush view canvas to this script.
+- Drag the grape prefab to this script.
+- Destroys all the remaining grapes on the screen after the game is over.
+
+### GrapeScript.cs
+- Is attached to the grape prefab.
+- Holds a method to detect collision to the floor collider.
+- Raises the missed grapes count.
+    
+# Tutorial
+Parts: [Dialogue.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/DialogueTest.cs)
+
+- Tutorial dialogue is a once time process in the game which helps the player go through all the steps in the game.
+
+### Dialogue.cs
+- Is poorly written and can be simplified **ALOT**
+- Is attached to GameMaster.cs.
+- Is used to run the tutorial for the game.
+- Only runs when the game is started the first time.
+- Is destroyed after completing once.
+- Appears again only if the player deletes the save file.
+
+# Player class
+Parts: [Player.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/Player.cs)
+
+- Static, non-monobehaviour class.
+- Is used to hold the player data.
+    - Name, experience, level and money.
+
+# Save and load
+Parts: [SaveLoadScript.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/SaveLoadScript.cs)
+
+- The game saves the users progression everytime he quits the application, or puts it to background.
+- Loads the savefile when player enters the app again.
+- Saveable data:
+    - Timers
+    - Custom wines
+    - Player data
+    - Inventory
+    - Tutorial completion
+    
+### SaveLoadScript.cs
+- Is attached to GameMaster.cs
+- Is used to save and load game data.
+- Creates .dat file which contains the saved data.
+- Uses binaryformatting to create save data.
+- Contains serializable classes that are saved.
+    - TimerData
+    - PlayerData
+    - InventoryData
+    - Tutorialdata
+
+# Options and profile
+Parts: [OptionsScript.cs](https://github.com/wimmalab-projects/wine-game/blob/master/Assets/Scripts/OptionsScript.cs)
+
+### Options canvas
+- Has options menu where the player can toggle music and delete save file
+- It also contains player profile
+
+### OptionsScript.cs
+- Is attached to Options Canvas
+- Drag all the UI gameobjects in the options canvas to this script
+- Is used to display and hide the options canvas, quit the application, toggle the music and delete the save file. 

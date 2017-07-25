@@ -24,12 +24,12 @@
 - [Animations](#animations)
 - [Audio](#audio)
 - [Feedback System](#feedback-system)
-- [Timer scripts](#timerscripts)
-- [Crush view](#crushview)
+- [Timer scripts](#timer-scripts)
+- [Crush view](#crush-view)
 - [Tutorial](#tutorial)
-- [Player class](#playerclass)
-- [Save and load](#saveandload)
-- [Options and profile](#optionsandprofile)
+- [Player class](#player-class)
+- [Save and load](#save-and-load)
+- [Options and profile](#options-and-profile)
 
 # About
 Unity version: Windows 10 x64, 5.6.1f1 (2860b30f0b54) Personal  

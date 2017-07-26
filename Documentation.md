@@ -329,3 +329,14 @@ Parts: [OptionsScript.cs](https://github.com/wimmalab-projects/wine-game/blob/ma
 - Is attached to Options Canvas
 - Drag all the UI gameobjects in the options canvas to this script
 - Is used to display and hide the options canvas, quit the application, toggle the music and delete the save file. 
+
+# Graphics
+
+- The game's graphics were made with Adobe Photoshop CC. 
+- Here are the pixel sizes for the items:
+    - 16x16 or 32x32 were used to make patterns such as the grass, ground, walls and floors.
+    - 100x100 canvas was used when making the characters, but their actual size is somewhere around 90x50.
+    - Backgrounds were made using a 224x412 canvas, and the width was doubled when making a background that would slide on screen.
+    - Sprout sprites were 44x32 pixels and inventory items 30x30 pixels.
+    - Application icon is a standard 128x128 pixels.
+- Character animations were made as frame animations on Unity.

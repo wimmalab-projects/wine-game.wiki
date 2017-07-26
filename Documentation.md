@@ -33,7 +33,7 @@
 
 # About
 Unity version: Windows 10 x64, 5.6.1f1 (2860b30f0b54) Personal  
-Soul of Wine Version: [2ae99f5598f722cb5aed10a22b5dc19829d5a4c2](https://github.com/wimmalab-projects/wine-game/commit/2ae99f5598f722cb5aed10a22b5dc19829d5a4c2)  
+Soul of Wine Version: [d1a96dadf38dea439285bad99dee775e65514e4b](https://github.com/wimmalab-projects/wine-game/commit/d1a96dadf38dea439285bad99dee775e65514e4b)  
 
 # GameMaster
 - Gamemasters original design idea, was to host every bit of code, that is not necessary to appear more than once (methods inside scripts that were present in multiple gameobjects were placed in gamemaster among other things). This kinda got lost during the development and now some are there and some aren't.
